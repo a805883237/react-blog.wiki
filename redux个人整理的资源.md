@@ -62,7 +62,7 @@ https://css-tricks.com/learning-react-redux/
 ## dva , 代替redux
 dva 是 framework，不是 library，类似 emberjs，会很明确地告诉你每个部件应该怎么写，这对于团队而言，会更可控。另外，除了 react 和 react-dom 是 peerDependencies 以外，dva 封装了所有其他依赖。
 
-
+## [精解·必读 Redux 卍解]https://www.cnblogs.com/lovesueee/p/5199686.html
 
 # 源码解读
 https://github.com/CodingMeUp/some_notes/issues/12
