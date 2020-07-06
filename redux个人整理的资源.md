@@ -66,3 +66,7 @@ dva 是 framework，不是 library，类似 emberjs，会很明确地告诉你�
 
 # 源码解读
 https://github.com/CodingMeUp/some_notes/issues/12
+
+
+# 超强 手写一个Redux，深入理解其原理
+https://juejin.im/post/5efec81be51d4534942dd589
