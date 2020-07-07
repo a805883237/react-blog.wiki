@@ -1,5 +1,6 @@
 ## 参考文章：
-[前端基础进阶（七）：全方位解读this](https://www.jianshu.com/p/d647aa6d1ae6)
+> [前端基础进阶（七）：全方位解读this](https://www.jianshu.com/p/d647aa6d1ae6)
+> [coffe1891/壹.2.3 彻底搞懂 this](https://github.com/coffe1891/frontend-hard-mode-interview/blob/master/1/1.2.3.md)
 
 
 ## 知识点
@@ -9,7 +10,9 @@
 - 如果函数独立调用，那么该函数内部的 `this`，则指向 `undefined`。但是在非严格模式中，当`this`指向`undefined`时，它会被自动指向全局对象。
 - `call`, `apply`, `bind` 可以改变 `this`的指向，具体区别见 [JavaScript基础心法——call apply bind](https://github.com/axuebin/articles/issues/7)
 - `new`操作符也会改变`this`指向。
+- 如果在**严格模式**下，就绑定到`undefined`，**否则**绑定到**全局对象**。
 
+- 箭头函数 **不遵守** `this`的四种指向规则，而是根据函数**定义时**的作用域来决定 `this` 的指向。何谓“定义时的作用域”？就是你定义这个箭头函数的时候，该箭头函数在哪个函数里，那么箭头函数体内的`this`就是它父函数的`this`。
 
 
 #### 补充：`new`执行时干了什么？
