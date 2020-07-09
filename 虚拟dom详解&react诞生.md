@@ -174,4 +174,10 @@ console.log(m); // 231
 
 
 
+***
+***
+
+> [怎么更好的理解虚拟DOM?（优，必读）](https://www.zhihu.com/question/29504639/answer/73607810)
+
+> [react 虚拟dom 浅析](http://www.alloyteam.com/2015/10/react-virtual-analysis-of-the-dom/)
 
