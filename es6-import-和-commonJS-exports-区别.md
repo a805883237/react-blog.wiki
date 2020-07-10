@@ -51,7 +51,7 @@ export default RefUseTest
 ```
 
 >> 用到的样式 `index.less`
-```
+```less
 // 识别 JSON.stringify 产生的缩进
 .format_variable_log{
     white-space: pre;
@@ -66,7 +66,7 @@ export default RefUseTest
 ```
 
 >> 组件A，用于观察、修改的组件 `components/module_a.jsx`
-```
+```js
 import React, { Component } from 'react'
 import { Tag, Select, Button, message } from 'antd';
 
@@ -186,7 +186,7 @@ export default ModulesAComp
 ```
 
 >> 组件B，用于观察、修改的组件 `components/module_b.jsx`, 和 `module_b` 相比，只有文案部分有些改动。
-```
+```js
 import React, { Component } from 'react'
 import { Tag, Select, Button, message } from 'antd';
 
@@ -306,7 +306,7 @@ export default ModulesBComp
 ```
 
 >> `commonJS`导出的内容，`components/exp/common_exp.js`
-```
+```js
 let variable_1 = 'common exports variable_1 ----:'
 
 const constant_1 = ['common', 'exports', 'constant_1'];
@@ -324,7 +324,7 @@ module.exports = {
 ```
 
 >> `es6`模块导出的文件： `components/exp/es6_exp.js`
-```
+```js
 export let variable_1 = 'es6 export variable_1 ----:'
 
 export const constant_1 = 'constant_1 default ';
@@ -339,7 +339,7 @@ export default constant_1;
 
 > 对了，还有订阅模式文件 `EventEmitter.js`
 > 此方法随便搜的 [react 中发布订阅模式使用](https://segmentfault.com/a/1190000017194450)
-```
+```js
 class EventEmitter {
     constructor() {
         this.listeners = {};
