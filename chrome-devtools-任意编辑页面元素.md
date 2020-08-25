@@ -1,0 +1,1 @@
+在控制台输入 `document.body.contentEditable = "true"` 或者 `document.designMode = ‘on’` 即可在页面中编辑任意元素内容。
