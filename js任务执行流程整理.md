@@ -58,13 +58,16 @@
 ## 参考文章优劣整理：
 
 > [知乎_js中的宏任务与微任务](https://zhuanlan.zhihu.com/p/78113300)
+
 **优选，必读** 文字描述思路清晰，任务队列诞生原因，执行顺序，进程交互等。部分任务有图解。
 
 > [掘金_浏览器多进程、JS单线程，EventLoop的相爱相杀](https://juejin.cn/post/6844903977713139719)
+
 **优选，必读** 全方位描述浏览器进程，以及进程之间交互逻辑，详细解释了为什么JS是单线程的、和GUI渲染进程互斥。
              关于事件循环、代码示例较多
 
 > [英文版_任务，微任务，队列和时间表](https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules/?utm_source=html5weekly)
+
    有关于浏览器如何执行代码的步进演示。从 队列，微任务，控制台角度显示代码执行顺序
 
 > [前端随笔 FE-Essay](https://github.com/i-want-offer/FE-Essay/blob/1513c5625ea46d445319b9999ecbfc81d1b62565/docs/JavaScript/Event-Loop%EF%BC%88%E6%B5%8F%E8%A7%88%E5%99%A8%EF%BC%89.md)
