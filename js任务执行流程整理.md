@@ -53,6 +53,23 @@
 - 渲染完毕后，`JS线程`继续**接管**，开始下一个宏任务（从事件队列中获取）
 
 
+### 宏任务包含：
+**当主代码执行完后(宏任务)，会立即检查微任务列表**
+- script(整体代码)，主代码
+- setTimeout
+- setInterval
+- I/O
+- UI交互事件
+- postMessage
+- MessageChannel
+- setImmediate(Node.js 环境)
+
+### 微任务包含：
+- Promise.then
+- Object.observe
+- MutaionObserver
+- process.nextTick(Node.js 环境)
+
 
 -----------
 ## 参考文章优劣整理：
@@ -69,6 +86,10 @@
 > [英文版_任务，微任务，队列和时间表](https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules/?utm_source=html5weekly)
 
    有关于浏览器如何执行代码的步进演示。从 队列，微任务，控制台角度显示代码执行顺序
+
+> [微信公众号](https://mp.weixin.qq.com/s/VZwAZcmAJGWeWrqRbiveaw)
+
+**动图详解，必读**。
 
 > [前端随笔 FE-Essay](https://github.com/i-want-offer/FE-Essay/blob/1513c5625ea46d445319b9999ecbfc81d1b62565/docs/JavaScript/Event-Loop%EF%BC%88%E6%B5%8F%E8%A7%88%E5%99%A8%EF%BC%89.md)
 
