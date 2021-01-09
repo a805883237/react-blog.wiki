@@ -1,0 +1,1 @@
+https://npm.taobao.org/mirrors/electron/11.1.1/
