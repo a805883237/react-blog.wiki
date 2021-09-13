@@ -29,4 +29,23 @@ feat: 更新内容
 4. `影响范围`
 影响内容
 
-> 设置模板
+
+
+> # 设置模板
+
+## 创建模板
+可创建于任何位置，建议根目录 `~/` 下，文件名自定 (例: `~/.commit_template`)
+```
+type: 简述
+
+描述:
+  修改内容
+影响范围:
+  影响内容
+```
+
+## 全局设置命令:
+```
+git config --global commit.template <commit_template文件路径>
+```
+例： `git config --global commit.template ~/.commit_template`
